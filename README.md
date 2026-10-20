@@ -11,6 +11,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **GoogleBook** (`googlebook`, v1.0.0) — GoogleBook
 - **Power** (`power`, v1.0.0) — powa
 - **Cerrote Sete** (`cerrote-sete`, v1.0.0) — cerrote sete aura farming
+- **Power2** (`power2`, v1.0.0) — very pinky, this doesn't suits me
 
 ## How to Install
 

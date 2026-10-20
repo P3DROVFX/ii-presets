@@ -91,6 +91,19 @@
             "screenshots": [
                 "presets/cerrote-sete/screenshots/1-2a55ebde.png"
             ]
+        },
+        {
+            "id": "power2",
+            "name": "Power2",
+            "description": "very pinky, this doesn't suits me",
+            "version": "1.0.0",
+            "configVersion": 31,
+            "path": "presets/power2",
+            "wallpaper": "presets/power2/wallpaper.jpg",
+            "banner": "presets/power2/banner.png",
+            "screenshots": [
+                "presets/power2/screenshots/1-9954968b.png"
+            ]
         }
     ]
 }
