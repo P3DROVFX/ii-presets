@@ -12,6 +12,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **Power** (`power`, v1.0.0) — powa
 - **Cerrote Sete** (`cerrote-sete`, v1.0.0) — cerrote sete aura farming
 - **Power2** (`power2`, v1.0.0) — very pinky, this doesn't suits me
+- **Joust** (`joust`, v1.0.0)
 
 ## How to Install
 

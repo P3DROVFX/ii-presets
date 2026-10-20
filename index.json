@@ -104,6 +104,19 @@
             "screenshots": [
                 "presets/power2/screenshots/1-9954968b.png"
             ]
+        },
+        {
+            "id": "joust",
+            "name": "Joust",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 29,
+            "path": "presets/joust",
+            "wallpaper": "presets/joust/wallpaper.png",
+            "banner": "presets/joust/banner.png",
+            "screenshots": [
+                "presets/joust/screenshots/1-b9a86e9d.png"
+            ]
         }
     ]
 }
