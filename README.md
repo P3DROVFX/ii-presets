@@ -13,6 +13,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **Cerrote Sete** (`cerrote-sete`, v1.0.0) — cerrote sete aura farming
 - **Power2** (`power2`, v1.0.0) — very pinky, this doesn't suits me
 - **Joust** (`joust`, v1.0.0)
+- **Blonde** (`blonde`, v1.0.0) — Original wallpaper: https://www.pixiv.net/en/artworks/143873862
 
 ## How to Install
 
