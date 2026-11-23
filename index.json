@@ -12,7 +12,8 @@
             "wallpaper": "presets/stayfocused/wallpaper.png",
             "screenshots": [
                 "presets/stayfocused/screenshots/1.png"
-            ]
+            ],
+            "updatedAt": "2026-09-03T03:02:13Z"
         },
         {
             "id": "estelar",
@@ -25,7 +26,8 @@
             "banner": "presets/estelar/banner.png",
             "screenshots": [
                 "presets/estelar/screenshots/1.png"
-            ]
+            ],
+            "updatedAt": "2026-09-03T05:12:37Z"
         },
         {
             "id": "f40",
@@ -38,7 +40,8 @@
             "banner": "presets/f40/banner.png",
             "screenshots": [
                 "presets/f40/screenshots/1.png"
-            ]
+            ],
+            "updatedAt": "2026-09-14T02:56:11Z"
         },
         {
             "id": "crabcake",
@@ -51,20 +54,22 @@
             "banner": "presets/crabcake/banner.png",
             "screenshots": [
                 "presets/crabcake/screenshots/1.png"
-            ]
+            ],
+            "updatedAt": "2026-09-15T06:22:34Z"
         },
         {
             "id": "googlebook",
             "name": "GoogleBook",
             "description": "GoogleBook",
-            "version": "1.0.0",
-            "configVersion": 27,
+            "version": "1.0.1",
+            "configVersion": 34,
             "path": "presets/googlebook",
             "wallpaper": "presets/googlebook/wallpaper.png",
             "banner": "presets/googlebook/banner.png",
             "screenshots": [
                 "presets/googlebook/screenshots/1-62b4e12c.png"
-            ]
+            ],
+            "updatedAt": "2026-11-23T06:26:27Z"
         },
         {
             "id": "power",
@@ -78,7 +83,8 @@
             "screenshots": [
                 "presets/power/screenshots/1-39c28b6f.png"
             ],
-            "poster": "presets/power/poster.jpg"
+            "poster": "presets/power/poster.jpg",
+            "updatedAt": "2026-10-06T14:55:35Z"
         },
         {
             "id": "cerrote-sete",
@@ -90,7 +96,8 @@
             "wallpaper": "presets/cerrote-sete/wallpaper.png",
             "screenshots": [
                 "presets/cerrote-sete/screenshots/1-2a55ebde.png"
-            ]
+            ],
+            "updatedAt": "2026-10-06T23:56:45Z"
         },
         {
             "id": "power2",
@@ -103,7 +110,8 @@
             "banner": "presets/power2/banner.png",
             "screenshots": [
                 "presets/power2/screenshots/1-9954968b.png"
-            ]
+            ],
+            "updatedAt": "2026-10-20T05:17:45Z"
         },
         {
             "id": "joust",
@@ -116,7 +124,8 @@
             "banner": "presets/joust/banner.png",
             "screenshots": [
                 "presets/joust/screenshots/1-b9a86e9d.png"
-            ]
+            ],
+            "updatedAt": "2026-10-20T05:19:36Z"
         },
         {
             "id": "blonde",
@@ -129,7 +138,8 @@
             "banner": "presets/blonde/banner.jpg",
             "screenshots": [
                 "presets/blonde/screenshots/1-fd3d4d16.png"
-            ]
+            ],
+            "updatedAt": "2026-11-12T19:44:02Z"
         }
     ]
 }

@@ -1,27 +1,4 @@
 {
-    "appStats": {
-        "defaultGranularity": "day",
-        "defaultMetric": "fg",
-        "enable": true,
-        "energySource": "auto",
-        "flushIntervalMs": 60000,
-        "gpuFullEvery": 30,
-        "idleTimeoutSec": 300,
-        "keepSelection": false,
-        "lastGranularity": "day",
-        "lastMetric": "focus",
-        "lastView": "apps",
-        "minDurationSec": 0,
-        "overlayEnabled": true,
-        "rememberLastView": true,
-        "retentionDays": 31,
-        "retentionMode": "previousMonth",
-        "sampleIntervalMs": 10000,
-        "showComparison": false,
-        "showHeadless": false,
-        "trackHeadless": true,
-        "weekStartsMonday": true
-    },
     "appearance": {
         "animationMultiplier": 0.8,
         "appLaunchAnimation": {
@@ -34,13 +11,16 @@
         },
         "blur": {
             "advancedOptions": true,
+            "appWindows": true,
             "brightness": 1,
             "contrast": 0.89,
             "ignoreOpacity": true,
             "inputMethods": true,
             "inputMethodsIgnoreAlpha": 0.8,
+            "mode": "live",
             "newOptimizations": true,
             "noise": 0.046,
+            "opaqueWindows": false,
             "passes": 3,
             "popups": false,
             "popupsIgnoreAlpha": 0.6,
@@ -77,6 +57,12 @@
         "icons": {
             "enableShapeMask": false,
             "enableThemed": false,
+            "iiPack": {
+                "glyphScale": 1,
+                "plateScale": 1,
+                "shape": "squircle",
+                "source": ""
+            },
             "shapeMask": "Circle"
         },
         "ignoreAlpha": 0.102,
@@ -89,6 +75,20 @@
         },
         "palette": {
             "accentColor": "",
+            "overrides": {
+                "dark": {
+                    "primary": "",
+                    "secondary": "",
+                    "surface": "",
+                    "tertiary": ""
+                },
+                "light": {
+                    "primary": "",
+                    "secondary": "",
+                    "surface": "",
+                    "tertiary": ""
+                }
+            },
             "type": "scheme-intense"
         },
         "roundingValue": 28,
@@ -121,6 +121,7 @@
     },
     "apps": {
         "bluetooth": "kcmshell6 kcm_bluetooth",
+        "editor": "zeditor",
         "manageUser": "kcmshell6 kcm_users",
         "network": "kcmshell6 kcm_networkmanagement",
         "networkEthernet": "kcmshell6 kcm_networkmanagement",
@@ -139,42 +140,182 @@
     "background": {
         "activeWidgets": [
             {
-                "id": "widget_clock_digital_1790114186481",
-                "lockBehavior": "center",
+                "id": "widget_clock_type_width_1795414808155",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
                 "placementStrategy": "free",
                 "positions": {
-                    "eDP-1": {
-                        "scale": 1.45,
-                        "x": 1470,
-                        "y": 303
+                    "HDMI-A-1": {
+                        "x": 70,
+                        "y": 170,
+                        "refWidth": 1920,
+                        "refHeight": 1080
                     }
                 },
-                "scale": 1.45,
-                "widgetId": "clock_digital",
-                "x": 1470,
-                "y": 303
+                "widgetId": "clock_type_width",
+                "x": 70,
+                "y": 170,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_media_android_1795414815741",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 70,
+                        "y": 420,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "media_android",
+                "x": 70,
+                "y": 420,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_weather_strip_1795414844226",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 70,
+                        "y": 670,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "weather_strip",
+                "x": 70,
+                "y": 670,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_water_glass_1795414965840",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1370,
+                        "y": 170,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "water_glass",
+                "x": 1370,
+                "y": 170,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_todo_focus_1795414994287",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1622,
+                        "y": 420,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "todo_focus",
+                "x": 1622,
+                "y": 420,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_quote_1795414998933",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1370,
+                        "y": 420,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "quote",
+                "x": 1370,
+                "y": 420,
+                "refWidth": 1920,
+                "refHeight": 1080
+            },
+            {
+                "id": "widget_shelf_2x1_1795415029743",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "HDMI-A-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "HDMI-A-1": {
+                        "x": 1370,
+                        "y": 670,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "shelf_2x1",
+                "x": 1370,
+                "y": 670,
+                "refWidth": 1920,
+                "refHeight": 1080
             }
         ],
         "animateWallpaperChanges": true,
         "blurGradientExperiment": false,
         "blurWhenWindowsOpen": false,
         "blurWhenWindowsOpenRadius": 20,
+        "centeredBackground": "#000000",
         "cheatsheetZoomOut": true,
         "desktopIconScale": 1,
         "desktopIcons": {
             "autoArrange": true,
             "avoidPanels": true,
             "flow": "columns",
+            "groupColor": "auto",
+            "groupColumns": 3,
+            "groupIconMask": "auto",
+            "groupShape": "circle",
+            "groups": [],
             "hidden": false,
             "iconBackground": "none",
+            "iconShadow": false,
             "keepSorted": true,
             "labelLines": 1,
             "labelStyle": "auto",
             "labels": "always",
+            "linkBadges": true,
             "margin": 12,
             "notificationBadges": true,
             "origin": "topLeft",
             "runningBadges": true,
+            "shelf": false,
             "sortBy": "name",
             "sortDescending": false,
             "spacing": "normal",
@@ -188,7 +329,7 @@
             "radius": 50
         },
         "hideWhenFullscreen": true,
-        "lightModeWallpaperPath": "$HOME/Pictures/Wallpapers/windows-11-day.jpg",
+        "lightModeWallpaperPath": "$HOME/Pictures/Wallpapers/light_mode_wallpaper.png",
         "lockscreenWallpaperPath": "$HOME/Pictures/Wallpapers/black_chrometype_wallpaper.mp4",
         "materialShapeScale": 1.08,
         "materialShapeShadow": false,
@@ -207,6 +348,9 @@
             },
             "enableBackgroundAnimation": true,
             "immersive": true,
+            "kineticBeatShake": false,
+            "kineticFisheye": true,
+            "kineticLyrics": true,
             "lyricsOffsetMs": 0,
             "musicVideo": {
                 "dimBackground": true,
@@ -226,6 +370,7 @@
             "togglePerMonitor": true,
             "visualizerMode": 1
         },
+        "monitorWallpapers": [],
         "overviewBackgroundStyle": "gnome",
         "overviewZoomOut": true,
         "parallax": {
@@ -240,15 +385,23 @@
             "widgetsFactor": 1.2,
             "workspaceZoom": 1.06
         },
+        "realGnomeAllMonitors": false,
         "referenceResolution": {
             "height": 1080,
             "width": 1920
         },
         "scaleLargeWallpapers": false,
+        "upscaylModel": "upscayl-standard-4x",
+        "upscaylPrompt": true,
         "useBackgroundOverviewAlways": false,
         "useSeparateLightModeWallpaper": false,
         "useSeparateLockscreenWallpaper": false,
         "useWallpaperEngine": false,
+        "videoBackend": "shell",
+        "videoDownscale": true,
+        "videoFrameTimes": [],
+        "videoPauseOnLock": true,
+        "videoPauseWhenWindowsOpen": true,
         "wallpaperAnimation": "random",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "",
@@ -273,33 +426,116 @@
                 "y": 100
             },
             "at_a_glance": {
-                "animateContent": true,
-                "calendarWindowMinutes": 60,
-                "dualColumnMode": false,
-                "enable": false,
-                "enableCalendar": true,
-                "enableEmail": true,
-                "enableKdeConnect": true,
-                "enableLocalSend": true,
-                "enableMedia": true,
-                "enableSports": true,
-                "enableTodo": true,
-                "enableWeather": true,
-                "placementStrategy": "free",
-                "servicePriority": [
-                    "media",
-                    "calendar",
-                    "sports",
-                    "todo",
-                    "email",
-                    "localsend",
-                    "kdeconnect",
-                    "fallback"
+                "animateChanges": true,
+                "complicationOnDate": "always",
+                "complications": [
+                    {
+                        "enabled": true,
+                        "id": "c-weather",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "showCondition": false
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "weather"
+                    },
+                    {
+                        "enabled": true,
+                        "id": "c-alarm",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "hoursAhead": 12,
+                            "includePhone": true
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "alarm"
+                    }
                 ],
-                "showLocation": true,
-                "showSeparators": true,
-                "showServiceLabel": false,
-                "sportsWindowHours": 12,
+                "complicationsFirst": false,
+                "enable": false,
+                "expandedEnabled": true,
+                "expandedOpenMode": "expanded",
+                "extraPadding": true,
+                "hideSensitive": "none",
+                "invisibleControls": true,
+                "layout": "horizontal",
+                "materialYouStyle": false,
+                "pageControlStyle": "dots",
+                "pinMode": "none",
+                "pinPosition": 1,
+                "pinTargetId": "",
+                "placementStrategy": "free",
+                "showPageControls": true,
+                "singlePage": false,
+                "targets": [
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-glance",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "hidden": [],
+                            "sportsWindowHours": 12
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "glance"
+                    },
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-calendar",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "dismissedEvents": [],
+                            "postEventMinutes": -1,
+                            "preEventMinutes": 60,
+                            "showAllDay": false,
+                            "showLocation": true,
+                            "showUnconfirmed": true
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "calendar"
+                    },
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-music",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "dismissedApps": [],
+                            "showAlbumArt": true,
+                            "showWhenPaused": false
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "music"
+                    },
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-date",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "dateFormat": ""
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "date"
+                    }
+                ],
+                "textShadow": false,
+                "tintColour": "white",
+                "whenUnavailable": "date",
                 "widgetSize": 100,
                 "widthCells": 3,
                 "x": 400,
@@ -356,6 +592,42 @@
                 "x": 200,
                 "y": 200
             },
+            "calendar_date_banner": {
+                "enable": false,
+                "italicHeadline": true,
+                "placementStrategy": "free",
+                "showNextEvent": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "calendar_date_shapes": {
+                "dayShape": "Clover4Leaf",
+                "enable": false,
+                "placementStrategy": "free",
+                "showWeekShapes": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "calendar_date_stack": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showShape": true,
+                "showWeekNumber": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "calendar_date_type": {
+                "accentWord": false,
+                "enable": false,
+                "heavyFirst": true,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "calendar_grid": {
                 "enable": false,
                 "expressiveColors": false,
@@ -367,6 +639,15 @@
                 "enable": false,
                 "expressiveColors": false,
                 "placementStrategy": "free",
+                "x": 200,
+                "y": 200
+            },
+            "calendar_month_tall": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showEventDots": true,
+                "showOtherMonths": false,
+                "widgetSize": 100,
                 "x": 200,
                 "y": 200
             },
@@ -388,6 +669,24 @@
                 "enable": false,
                 "expressiveColors": false,
                 "placementStrategy": "free",
+                "x": 200,
+                "y": 200
+            },
+            "calendar_week_agenda": {
+                "dimPastDays": true,
+                "enable": false,
+                "maxEventsPerDay": 2,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "calendar_week_strip": {
+                "dimPastDays": true,
+                "enable": false,
+                "placementStrategy": "free",
+                "showEventDots": true,
+                "widgetSize": 100,
                 "x": 200,
                 "y": 200
             },
@@ -415,6 +714,31 @@
                 "widgetSize": 100,
                 "x": 249.21,
                 "y": 612.92
+            },
+            "clock_bloom": {
+                "enable": false,
+                "filled": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_california": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDate": true,
+                "showSeconds": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_capsule": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDate": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
             },
             "clock_cookie": {
                 "aiStyling": false,
@@ -476,6 +800,25 @@
                 "x": 200,
                 "y": 200
             },
+            "clock_dome": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDate": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_duo": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showBackground": true,
+                "showNumerals": true,
+                "textShadow": true,
+                "wavyRing": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "clock_expressive_card": {
                 "enable": false,
                 "placementStrategy": "free",
@@ -499,6 +842,14 @@
                 "x": 200,
                 "y": 200
             },
+            "clock_hour_shape": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showMinutes": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "clock_ios": {
                 "clockFontVariant": "bold",
                 "dateFontVariant": "medium",
@@ -506,6 +857,23 @@
                 "enable": false,
                 "placementStrategy": "free",
                 "showDate": true,
+                "x": 200,
+                "y": 200
+            },
+            "clock_ios_analog": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDial": true,
+                "showSeconds": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_ios_tile": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showTicks": true,
+                "widgetSize": 100,
                 "x": 200,
                 "y": 200
             },
@@ -524,6 +892,56 @@
                 "showTopLabel": true,
                 "use24h": true,
                 "useAccentColor": false,
+                "x": 200,
+                "y": 200
+            },
+            "clock_numeral": {
+                "enable": false,
+                "placementStrategy": "free",
+                "romanNumerals": false,
+                "showBackground": true,
+                "showDate": true,
+                "textShadow": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_totem": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showWeek": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_type_stack": {
+                "enable": false,
+                "heavyTop": true,
+                "placementStrategy": "free",
+                "showBackground": true,
+                "textShadow": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_type_weight": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showBackground": true,
+                "textShadow": true,
+                "weightFollowsMinutes": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_type_width": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showBackground": true,
+                "showPartOfDay": true,
+                "textShadow": true,
+                "widgetSize": 100,
+                "widthFollowsHour": false,
                 "x": 200,
                 "y": 200
             },
@@ -582,6 +1000,17 @@
                 "x": 400,
                 "y": 100
             },
+            "converter_2x1": {
+                "category": "length",
+                "enable": false,
+                "from": "cm",
+                "placementStrategy": "free",
+                "to": "in",
+                "value": 1,
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
             "dark_mode_pill": {
                 "enable": false,
                 "expressiveColors": false,
@@ -617,6 +1046,20 @@
                 "x": 200,
                 "y": 200
             },
+            "easyeffects_preset_landscape": {
+                "enable": false,
+                "expressiveColors": false,
+                "placementStrategy": "free",
+                "x": 200,
+                "y": 200
+            },
+            "easyeffects_preset_portrait": {
+                "enable": false,
+                "expressiveColors": false,
+                "placementStrategy": "free",
+                "x": 200,
+                "y": 200
+            },
             "email_inbox": {
                 "enable": false,
                 "expressiveColors": false,
@@ -635,6 +1078,22 @@
             "enableInnerShadow": false,
             "enableShadows": false,
             "enableSnap": true,
+            "favorites_1x1": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showLabels": true,
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "favorites_row": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showLabels": true,
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
             "gridStep": 10,
             "grid_card_clock": {
                 "enable": false,
@@ -642,6 +1101,13 @@
                 "widgetSize": 100,
                 "x": 400,
                 "y": 100
+            },
+            "home_devices": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
             },
             "lightweightPreviews": true,
             "lockWidgetPositions": false,
@@ -678,6 +1144,47 @@
                 "enableInnerShadow": false,
                 "enableShadows": false,
                 "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_cover": {
+                "artistChip": true,
+                "blurStrength": 70,
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_deck": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayerChip": true,
+                "showTimes": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_halo": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "morphArt": true,
+                "placementStrategy": "free",
+                "wavyRing": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_poster": {
+                "accentTitle": true,
+                "artShape": "Puffy",
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayLabel": true,
                 "widgetSize": 100,
                 "x": 200,
                 "y": 200
@@ -772,9 +1279,73 @@
                 "x": 200,
                 "y": 200
             },
+            "people_birthday": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "people_birthdays": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "people_countdowns": {
+                "enable": false,
+                "events": [
+                    {
+                        "date": "2027-06-06",
+                        "title": "Birthday",
+                        "yearly": false
+                    }
+                ],
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "people_favorites": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "people_holiday": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "phone_deck": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "phone_key": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "phone_tower": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
             "photo": {
                 "enable": false,
                 "expressiveColors": false,
+                "imagePath": "",
                 "placementStrategy": "free",
                 "x": 200,
                 "y": 200
@@ -782,34 +1353,66 @@
             "photo_1x1": {
                 "backgroundShape": "Cookie9Sided",
                 "enable": false,
+                "imagePath": "$HOME/.config/illogical-impulse/presets/Blonde_photo0.png",
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 100,
+                "asset": "photo0"
+            },
+            "photo_minimal_temp_2x1": {
+                "enable": false,
+                "expressiveColors": false,
+                "imagePath": "$HOME/.config/illogical-impulse/presets/Blonde_photo1.jpg",
+                "placementStrategy": "free",
+                "showOverlay": true,
+                "x": 200,
+                "y": 200,
+                "asset": "photo1"
+            },
+            "photo_pill_2x1": {
+                "enable": false,
+                "expressiveColors": false,
+                "imagePath": "$HOME/.config/illogical-impulse/presets/Blonde_photo1.jpg",
+                "placementStrategy": "free",
+                "showOverlay": true,
+                "x": 200,
+                "y": 200,
+                "asset": "photo1"
+            },
+            "photo_plain_1x1": {
+                "enable": false,
+                "imagePath": "",
                 "placementStrategy": "free",
                 "widgetSize": 100,
                 "x": 400,
                 "y": 100
             },
-            "photo_minimal_temp_2x1": {
+            "photo_plain_1x2": {
                 "enable": false,
-                "expressiveColors": false,
+                "imagePath": "",
                 "placementStrategy": "free",
-                "showOverlay": true,
-                "x": 200,
-                "y": 200
+                "widgetSize": 100,
+                "x": 400,
+                "y": 100
             },
-            "photo_pill_2x1": {
+            "photo_plain_2x1": {
                 "enable": false,
-                "expressiveColors": false,
+                "imagePath": "",
                 "placementStrategy": "free",
-                "showOverlay": true,
-                "x": 200,
-                "y": 200
+                "widgetSize": 100,
+                "x": 400,
+                "y": 100
             },
             "photo_weather_2x1": {
                 "enable": false,
                 "expressiveColors": false,
+                "imagePath": "$HOME/.config/illogical-impulse/presets/Blonde_photo2.png",
                 "placementStrategy": "free",
                 "showOverlay": true,
                 "x": 200,
-                "y": 200
+                "y": 200,
+                "asset": "photo2"
             },
             "quick_actions": {
                 "bottomButton1": "translator",
@@ -828,6 +1431,20 @@
                 "quoteText": "boink",
                 "x": 200,
                 "y": 200
+            },
+            "resource_columns": {
+                "enable": false,
+                "items": [
+                    "cpu",
+                    "ram",
+                    "disk"
+                ],
+                "orientation": "horizontal",
+                "placementStrategy": "free",
+                "showLabels": true,
+                "widgetSize": 100,
+                "x": 400,
+                "y": 100
             },
             "resource_cpu_pill": {
                 "aspectRatio": "1x0.5",
@@ -864,6 +1481,21 @@
                 "placementStrategy": "free",
                 "showDetails": true,
                 "widgetSize": 100,
+                "x": 400,
+                "y": 100
+            },
+            "resource_tiles": {
+                "enable": false,
+                "items": [
+                    "cpu",
+                    "ram",
+                    "gpu"
+                ],
+                "orientation": "horizontal",
+                "placementStrategy": "free",
+                "showDetail": true,
+                "showOrnament": true,
+                "widgetSize": 70,
                 "x": 400,
                 "y": 100
             },
@@ -914,10 +1546,131 @@
                 "x": 400,
                 "y": 100
             },
+            "search_pixel": {
+                "action1": "lens",
+                "action2": "music_rec",
+                "action3": "ai_chat",
+                "enable": false,
+                "hint": "",
+                "logo": "google",
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "search_shortcuts": {
+                "barAction": "ai_chat",
+                "enable": false,
+                "hint": "",
+                "placementStrategy": "free",
+                "shortcut1": "clipboard",
+                "shortcut2": "emojis",
+                "shortcut3": "files",
+                "shortcut4": "lens",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "send_drop": {
+                "backend": "kdeconnect",
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "session_grid": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "shelf_1x1": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "shelf_1x2": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "shelf_2x1": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
             "showOnlyOnSingleMonitor": false,
             "targetMonitor": "",
+            "timer_countdown": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "timer_pomodoro": {
+                "enable": false,
+                "placementStrategy": "free",
+                "wavyRing": true,
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "timer_stopwatch": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
             "tintOpacity": 0.36,
             "tintOpacityEnabled": false,
+            "todo_board": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "todo_column": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showProgress": true,
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "todo_focus": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showPosition": true,
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
+            "translator_widget": {
+                "enable": false,
+                "placementStrategy": "free",
+                "quickLanguages": [
+                    "en",
+                    "pt-BR",
+                    "es",
+                    "fr",
+                    "de",
+                    "ja"
+                ],
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
+            },
             "triple_ring_clock": {
                 "boldFont": true,
                 "enable": false,
@@ -934,6 +1687,13 @@
                 "placementStrategy": "free",
                 "x": 200,
                 "y": 200
+            },
+            "water_glass": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 400,
+                "y": 120
             },
             "water_reminder": {
                 "dailyGoal": 8,
@@ -1004,6 +1764,27 @@
                 "x": 200,
                 "y": 200
             },
+            "weather_collage": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_daylight": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_dial": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "weather_forecast": {
                 "enable": false,
                 "expressiveColors": true,
@@ -1026,6 +1807,20 @@
                 "x": 200,
                 "y": 200
             },
+            "weather_monolith": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_pattern": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "weather_pill": {
                 "enable": false,
                 "expressiveColors": true,
@@ -1033,10 +1828,74 @@
                 "x": 200,
                 "y": 200
             },
+            "weather_ranges": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_ribbon": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_silhouette": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_strip": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "weather_typography": {
                 "enable": false,
                 "expressiveColors": true,
                 "placementStrategy": "free",
+                "x": 200,
+                "y": 200
+            },
+            "wellbeing_bedtime": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "wellbeing_break": {
+                "breakEveryMinutes": 50,
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "wellbeing_day": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "wellbeing_limits": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "wellbeing_screen_ring": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
                 "x": 200,
                 "y": 200
             },
@@ -1091,6 +1950,7 @@
             "showWindowLabel": false,
             "visualization": "resource"
         },
+        "amoledBackground": false,
         "autoHide": {
             "enable": false,
             "hoverDelay": 0,
@@ -1115,7 +1975,9 @@
             "swapPrimaryWithSecondary": false
         },
         "bluetooth": {
-            "colorMode": "primary"
+            "colorMode": "primary",
+            "sculptShowName": false,
+            "sculptVariant": "badge"
         },
         "bluetoothDevicesLayout": "expressive",
         "borderless": false,
@@ -1123,6 +1985,7 @@
         "clock": {
             "colorMode": "secondary",
             "secondaryOpposite": false,
+            "showDayName": true,
             "showPrimary": true,
             "showSecondary": true,
             "showSeconds": false,
@@ -1138,6 +2001,7 @@
         "dashboardButton": {
             "colorMode": "secondary",
             "orbVariant": "filled",
+            "sculptVariant": "tile",
             "showAlarms": true,
             "showBluetooth": true,
             "showCaffeine": true,
@@ -1191,7 +2055,7 @@
             "askpassTerminalStyle": "pill",
             "autoHide": false,
             "auxiliaryBubble": true,
-            "centerInBar": true,
+            "centerInBar": false,
             "clickToExpand": false,
             "disableAiStatus": false,
             "disableAlarm": false,
@@ -1199,10 +2063,13 @@
             "disableBatteryGlance": true,
             "disableBluetooth": false,
             "disableClipboard": false,
+            "disableDate": true,
             "disableDictation": false,
             "disableDiscordVoice": false,
             "disableEarbuds": false,
+            "disableEasyEffects": true,
             "disableFingerprint": false,
+            "disableHealth": false,
             "disableKdeConnectInLocalSend": false,
             "disableKeyboard": false,
             "disableLocalSend": false,
@@ -1212,10 +2079,13 @@
             "disableOsd": false,
             "disablePhoneCall": false,
             "disablePhoneLink": false,
+            "disablePhoneLive": false,
             "disablePhoneMirror": false,
             "disablePrivacy": false,
             "disableProgress": false,
             "disableRecording": false,
+            "disableReminder": false,
+            "disableReminderSoon": false,
             "disableSongRec": false,
             "disableSports": false,
             "disableSystemTray": true,
@@ -1224,6 +2094,7 @@
             "disableVpn": false,
             "disableWeather": false,
             "disableWifi": false,
+            "disableWindowSwitcher": false,
             "disableWorkspaces": false,
             "disableWorkspacesBubble": false,
             "dropShadow": false,
@@ -1234,6 +2105,7 @@
             "integratedSessionMenu": true,
             "integratedWallpaperBrowser": true,
             "onlyShowOnSingleMonitor": false,
+            "pinMediaBubble": true,
             "shape": "island",
             "singleMonitorName": "",
             "wallpaperBrowserStyle": "row"
@@ -1253,6 +2125,8 @@
         },
         "keyboardLayout": {
             "colorMode": "primary",
+            "sculptShowName": true,
+            "sculptVariant": "dial",
             "secondaryOpposite": false,
             "showPrimary": true,
             "showSecondary": true,
@@ -1260,12 +2134,28 @@
             "uppercaseLayout": false
         },
         "layouts": {
-            "center": [],
+            "center": [
+                {
+                    "centered": false,
+                    "id": "music_player",
+                    "visible": true
+                },
+                {
+                    "centered": true,
+                    "id": "workspaces",
+                    "visible": true
+                },
+                {
+                    "centered": false,
+                    "id": "weather",
+                    "visible": true
+                }
+            ],
             "left": [
                 {
                     "centered": false,
                     "id": "privacy_pill",
-                    "visible": true
+                    "visible": false
                 },
                 {
                     "centered": false,
@@ -1274,13 +2164,8 @@
                 },
                 {
                     "centered": false,
-                    "id": "record_indicator",
-                    "visible": false
-                },
-                {
-                    "centered": false,
-                    "id": "mode_indicator",
-                    "visible": false
+                    "id": "search",
+                    "visible": true
                 },
                 {
                     "centered": false,
@@ -1291,6 +2176,11 @@
                     "centered": false,
                     "id": "system_monitor",
                     "visible": true
+                },
+                {
+                    "centered": false,
+                    "id": "record_indicator",
+                    "visible": false
                 }
             ],
             "right": [
@@ -1311,6 +2201,11 @@
                 },
                 {
                     "centered": false,
+                    "id": "notifications_button",
+                    "visible": true
+                },
+                {
+                    "centered": false,
                     "id": "dashboard_panel_button",
                     "visible": true
                 },
@@ -1326,20 +2221,40 @@
                 "enable": false
             },
             "colorMode": "tertiaryContainer",
-            "customSize": 200,
+            "customSize": 175,
             "enableVolumeScroll": false,
             "expressivePopup": false,
             "lyrics": {
-                "customSize": 300,
-                "enable": true,
+                "customSize": 250,
+                "enable": false,
                 "style": "scroller",
                 "useGradientMask": true
             },
             "maxSize": 400,
             "popupStyle": "android",
-            "useFixedSize": false
+            "useFixedSize": true
+        },
+        "networkSpeed": {
+            "colorMode": "primary",
+            "compact": true,
+            "expressiveVariant": "split",
+            "hideWhenOffline": false,
+            "mode": "both",
+            "showUnit": true,
+            "unit": "bytes"
+        },
+        "notificationButton": {
+            "colorMode": "secondaryContainer"
         },
         "onlyShowOnSingleMonitor": false,
+        "passwordManager": {
+            "autoLock": 15,
+            "clipboardClear": 30,
+            "colorMode": "primary",
+            "lockWithScreen": true,
+            "provider": "auto",
+            "suggestForWindow": true
+        },
         "policies": {
             "colorMode": "primaryContainer"
         },
@@ -1383,9 +2298,11 @@
             "alwaysShowDisk": false,
             "alwaysShowRam": true,
             "alwaysShowSwap": false,
+            "colorMode": "primary",
             "cpuWarningThreshold": 90,
             "expressivePopup": true,
             "memoryWarningThreshold": 95,
+            "sculptVariant": "trace",
             "showDocker": true,
             "showPercentageText": true,
             "swapWarningThreshold": 85
@@ -1393,9 +2310,11 @@
         "screenList": [],
         "searchWidget": {
             "colorMode": "tertiary",
+            "sculptVariant": "display",
             "showShortcutHint": true,
-            "sizeMode": "balanced"
+            "sizeMode": "compact"
         },
+        "sidebarClickOpen": true,
         "singleMonitorName": "",
         "sizes": {
             "height": 40,
@@ -1403,9 +2322,12 @@
         },
         "sports": {
             "activeGameId": "",
+            "apiEnabled": true,
+            "cardAnimation": true,
             "colorMode": "primary",
-            "customOrder": [],
             "enable": true,
+            "followedTeams": [],
+            "goalAnimation": true,
             "maxCardsPopup": 4,
             "monitoredLeagues": [
                 {
@@ -1466,7 +2388,9 @@
             "date": "expressive",
             "keyboard": "default",
             "media": "default",
+            "networkSpeed": "expressive",
             "notification": "default",
+            "passwordManager": "expressive",
             "policies": "default",
             "portWatcher": "expressive",
             "power": "default",
@@ -1477,14 +2401,15 @@
             "systray": "default",
             "timer": "expressive",
             "utilButtons": "expressive",
-            "weather": "expressive",
-            "workspaces": "default"
+            "weather": "default",
+            "workspaces": "pills"
         },
         "systray": {
             "colorMode": "secondaryContainer"
         },
         "timers": {
             "colorMode": "tertiaryContainer",
+            "sculptVariant": "phases",
             "showCountdowns": true,
             "showPomodoro": true,
             "showStopwatch": true
@@ -1493,22 +2418,26 @@
             "clickToShow": false,
             "closeDelay": 50,
             "compactPopups": false,
+            "displayModesOnHotplug": true,
             "enableBluetoothConnectionPopup": true,
             "enableColorPickerPopup": true,
+            "enableDisplayModesPopup": true,
             "enableKeyboardLayoutTransitionPopup": true,
             "enablePopups": true,
             "enableTooltips": true,
             "popupScaleMultiplier": 1
         },
-        "topLeftIcon": "google-gemini",
+        "topLeftIcon": "microsoft",
         "transparentGlow": true,
         "useMaterialSymbolForTopLeftIcon": false,
         "utilButtons": {
             "colorMode": "primary",
             "isRecording": false,
+            "sculptVariant": "media",
             "showColorPicker": true,
             "showDarkModeToggle": false,
             "showKeyboardToggle": false,
+            "showLiveDraw": true,
             "showMicToggle": false,
             "showPerformanceProfileToggle": false,
             "showPhoneMirror": true,
@@ -1526,15 +2455,19 @@
         "weatherWidget": {
             "colorMode": "tonal",
             "horizonVariant": "balanced",
+            "sculptShowDetails": true,
+            "sculptVariant": "poster",
             "tesseraVariant": "paired"
         },
         "workspaces": {
             "activeIndicatorOpacity": 100,
             "activeIndicatorShape": "Cookie9Sided",
             "alwaysShowNumbers": true,
-            "autoCompact": false,
-            "autoCompactCurrentGap": "onswitch",
-            "autoCompactDelay": 600,
+            "arranger": {
+                "autoCloseGaps": false,
+                "currentGap": "onswitch",
+                "delay": 600
+            },
             "colorMode": "primary",
             "dockHoverEffect": true,
             "dockShowActiveIndicator": true,
@@ -1561,6 +2494,7 @@
     "battery": {
         "automaticSuspend": true,
         "critical": 5,
+        "defaultStateWhenFull": true,
         "full": 101,
         "low": 20,
         "notifyCharged": true,
@@ -1632,52 +2566,20 @@
             "upcomingHorizonDays": 14
         }
     },
-    "clockApp": {
-        "analogWorldClock": true,
-        "bedtime": {
-            "days": [
-                true,
-                true,
-                true,
-                true,
-                true,
-                true,
-                true
-            ],
-            "enable": true,
-            "nightEndsHour": 5,
-            "remindEveryMinutes": 15,
-            "time": "00:30",
-            "windDownMinutes": 15
-        },
-        "enable": true,
-        "phoneAlarm": {
-            "clockApps": [
-                "Clock",
-                "Rel\u00f3gio",
-                "Alarm",
-                "Alarme",
-                "com.google.android.deskclock",
-                "com.sec.android.app.clockpackage"
-            ],
-            "enable": true,
-            "ignorePackages": [
-                "com.samsung.android.app.routines"
-            ],
-            "pollMinutes": 10
-        },
-        "showSecondsInApp": true,
-        "showTimetableEvents": true,
-        "startTab": "last",
-        "timetableLeadMinutes": 15,
-        "timetableLookaheadDays": 2
-    },
-    "configVersion": 27,
+    "configVersion": 34,
     "conflictKiller": {
         "autoKillNotificationDaemons": false,
         "autoKillTrays": false
     },
+    "contextMenu": {
+        "customEntries": [],
+        "layouts": [],
+        "scale": 1,
+        "style": "comfortable",
+        "submenus": "inline"
+    },
     "crosshair": {
+        "autoPin": false,
         "code": "0;P;c;1;o;1;d;1;m;1;0l;4;0o;0;1b;0"
     },
     "dictation": {
@@ -1708,15 +2610,17 @@
         "strict": true
     },
     "dock": {
+        "autoOverflowGroup": true,
+        "blockHoverInFullscreen": true,
         "dimInactiveIcons": false,
         "dockRadius": -1,
-        "dockStyle": "hug",
+        "dockStyle": "full_width_concave",
         "enable": true,
         "enableAppGroups": true,
         "enableAppTooltip": false,
-        "enableMagnification": true,
+        "enableMagnification": false,
         "enablePreview": true,
-        "enableShapeMask": true,
+        "enableShapeMask": false,
         "height": 56,
         "hoverRegionHeight": 2,
         "hoverToReveal": true,
@@ -1725,6 +2629,7 @@
         "islandsStyle": false,
         "isolateMonitors": true,
         "launchAnimation": "bounce",
+        "lockReorder": false,
         "magnificationCurve": "cosine",
         "magnificationDynamicSpacing": true,
         "magnificationInfluenceRadius": 2.35,
@@ -1733,16 +2638,23 @@
         "manualOrder": [
             "app:org.gnome.Nautilus"
         ],
+        "mediaSquare": false,
         "monochromeIcons": false,
         "notificationAnimation": "bounce",
-        "pinnedOnStartup": false,
+        "pinnedOnStartup": true,
         "position": "bottom",
+        "runningIndicatorLength": 12,
+        "runningIndicatorMaxVisible": 5,
+        "runningIndicatorNeutralColor": false,
+        "runningIndicatorScaleWithDock": true,
+        "runningIndicatorStyle": "pill",
+        "runningIndicatorThickness": 4,
         "shapeMask": "Circle",
         "showDividers": false,
         "showNotificationBadges": true,
         "showOnlyOnFocusedMonitor": true,
         "smartGrouping": false,
-        "widgetRadius": -1
+        "widgetRadius": 6
     },
     "dockToPanel": {
         "alignToWorkspace": false,
@@ -1763,6 +2675,7 @@
         },
         "behavior": {
             "autoHide": false,
+            "clickToOpenDashboard": false,
             "collapseGraceMs": 380,
             "dashboardDwellMs": 320,
             "hideOnFullscreen": true,
@@ -1920,6 +2833,11 @@
             "colorPicker": {
                 "enable": true
             },
+            "date": {
+                "enable": false,
+                "notchHeight": 36,
+                "side": "right"
+            },
             "dictation": {
                 "enable": true,
                 "notchHeight": 44,
@@ -1933,7 +2851,14 @@
                 "notchHeight": 36,
                 "side": "right"
             },
+            "easyEffects": {
+                "enable": false,
+                "side": "right"
+            },
             "fingerprint": {
+                "enable": true
+            },
+            "health": {
                 "enable": true
             },
             "keyboard": {
@@ -1988,6 +2913,12 @@
                 "notchHeight": 36,
                 "side": "left"
             },
+            "reminder": {
+                "enable": true
+            },
+            "reminderSoon": {
+                "enable": true
+            },
             "session": {
                 "enable": true
             },
@@ -2000,6 +2931,22 @@
             "systemTray": {
                 "enable": false,
                 "side": "right"
+            },
+            "teleprompter": {
+                "bold": true,
+                "countdownSeconds": 3,
+                "enable": false,
+                "expandedLines": 5,
+                "finishHoldSeconds": 4,
+                "fontSize": 22,
+                "holdVisible": true,
+                "lines": 2,
+                "loop": false,
+                "mirror": false,
+                "showProgress": true,
+                "speed": 45,
+                "text": "",
+                "width": 520
             },
             "timer": {
                 "enable": true,
@@ -2025,6 +2972,9 @@
                 "notchHeight": 36,
                 "ttlMs": 3000
             },
+            "windowSwitcher": {
+                "enable": true
+            },
             "workspaces": {
                 "enable": true,
                 "ignoreSpecial": true,
@@ -2034,8 +2984,98 @@
             }
         }
     },
+    "easyEffects": {
+        "appEnable": true,
+        "applyDeviceDefaultOnStart": true,
+        "applyDeviceDefaultOnSwitch": true,
+        "cycleScope": "device",
+        "hero": {
+            "art": "shape",
+            "showButtons": true,
+            "showCaption": true,
+            "showDefault": true,
+            "showDevice": true,
+            "showEffects": true,
+            "showName": true,
+            "showState": true,
+            "showWave": true,
+            "topography": true,
+            "topographyReactive": true,
+            "topographyStrength": 100
+        },
+        "liveApply": true,
+        "osdOnSwitch": true,
+        "preferFlatpak": true,
+        "startTab": "last",
+        "widget": {
+            "art": "shape",
+            "pauseOnWindows": true,
+            "pipeline": "output",
+            "showButtons": true,
+            "showCaption": true,
+            "showDefault": true,
+            "showDevice": true,
+            "showEffects": true,
+            "showName": true,
+            "showState": true,
+            "showWave": true,
+            "topography": true,
+            "topographyReactive": true,
+            "topographyStrength": 100
+        }
+    },
     "hacks": {
         "arbitraryRaceConditionDelay": 20
+    },
+    "health": {
+        "alerts": {
+            "holdInFullscreen": true,
+            "island": true,
+            "maxPer10Min": 3,
+            "notifyFallback": true
+        },
+        "assistant": {
+            "enable": true,
+            "redact": true
+        },
+        "enable": true,
+        "guard": {
+            "enable": true,
+            "openTerminal": true
+        },
+        "historyDays": 30,
+        "noise": {
+            "knownAfterBoots": 3,
+            "ofLastBoots": 5,
+            "quietDaysForNew": 14
+        },
+        "sources": {
+            "appLaunches": true,
+            "boot": true,
+            "crashes": true,
+            "drives": true,
+            "filesystems": true,
+            "firmware": true,
+            "hardware": true,
+            "journal": true,
+            "packages": true,
+            "pressure": true,
+            "rebuild": true,
+            "shell": true,
+            "shellLog": false,
+            "thermals": true,
+            "timesync": true,
+            "units": true,
+            "userUnits": true
+        },
+        "thresholds": {
+            "batteryWearPercent": 80,
+            "diskCritPercent": 97,
+            "diskWarnPercent": 90,
+            "psiMemPercent": 10,
+            "restartLoop": 5,
+            "shellMemoryMb": 1200
+        }
     },
     "hyprland": {
         "advancedSettings": false,
@@ -2053,6 +3093,145 @@
         ],
         "warnLeadSec": 60
     },
+    "iiTools": {
+        "audio": {
+            "enable": true
+        },
+        "calendar": {
+            "colors": true,
+            "dedupe": true,
+            "enable": true,
+            "hidden": [],
+            "hideDeclined": true,
+            "notify": false,
+            "prefer": "phone",
+            "shown": [],
+            "write": true
+        },
+        "callAudio": {
+            "auto": true,
+            "enable": true
+        },
+        "calls": {
+            "enable": true,
+            "pauseMedia": true
+        },
+        "camera": {
+            "enable": true,
+            "output": "v4l2",
+            "useDroidcam": false
+        },
+        "clipboard": {
+            "enable": true,
+            "history": true
+        },
+        "deck": {
+            "commands": [],
+            "enable": true
+        },
+        "dnd": {
+            "enable": true,
+            "modes": [],
+            "phoneFollowsShell": true,
+            "phoneTurnsOn": "",
+            "shellFollowsPhone": true
+        },
+        "draw": {
+            "enable": true
+        },
+        "enable": true,
+        "files": {
+            "enable": true
+        },
+        "focus": {
+            "enable": true
+        },
+        "gallery": {
+            "enable": true
+        },
+        "handoff": {
+            "onLock": true
+        },
+        "liveUpdates": {
+            "enable": true
+        },
+        "look": {
+            "enable": true
+        },
+        "media": {
+            "enable": true
+        },
+        "mic": {
+            "enable": true,
+            "useDroidcam": false
+        },
+        "notifications": {
+            "enable": true
+        },
+        "otp": {
+            "autoCopy": true,
+            "clearAfter": 60,
+            "enable": true
+        },
+        "pcLink": {
+            "clipboard": true,
+            "enable": true
+        },
+        "pcLive": {
+            "enable": true
+        },
+        "pcMedia": {
+            "enable": true
+        },
+        "perf": {
+            "enable": true
+        },
+        "phoneData": {
+            "enable": true
+        },
+        "port": 47210,
+        "present": {
+            "enable": true
+        },
+        "primary": true,
+        "remote": {
+            "enable": true,
+            "power": true
+        },
+        "screen": {
+            "enable": true,
+            "keepPcAudio": true,
+            "wireless": true
+        },
+        "screenshots": {
+            "autoToPhone": true,
+            "enable": true
+        },
+        "share": {
+            "enable": true
+        },
+        "tailscale": {
+            "enable": false
+        },
+        "touchpad": {
+            "enable": true
+        },
+        "usage": {
+            "enable": true
+        },
+        "voice": {
+            "enable": true
+        },
+        "wallSync": {
+            "enable": true
+        },
+        "wallpaper": {
+            "enable": true
+        },
+        "wol": {
+            "enable": true
+        }
+    },
     "interactions": {
         "deadPixelWorkaround": {
             "enable": false
@@ -2062,8 +3241,25 @@
             "fasterTouchpadScroll": false,
             "mouseScrollDeltaThreshold": 120,
             "mouseScrollFactor": 120,
+            "touchpadKinetic": true,
             "touchpadScrollFactor": 450,
             "uniformMouseWheel": false
+        },
+        "tabletButtons": {
+            "aux": [
+                "liveDraw",
+                "liveDrawUndo",
+                "liveDrawSpotlight",
+                "liveDrawBoard"
+            ],
+            "dragSpeed": 1,
+            "enable": true,
+            "invertDrag": true,
+            "pen": [
+                "scrollUp",
+                "keep"
+            ],
+            "scrollStep": 1
         },
         "touchGestures": {
             "bindings": {
@@ -2099,17 +3295,54 @@
             "transform": "auto",
             "velocityThreshold": 650,
             "visualFeedback": true
+        },
+        "touchpadGestures": {
+            "bindings": [
+                {
+                    "action": "move",
+                    "direction": "swipe",
+                    "fingers": 4,
+                    "kind": "hyprland"
+                },
+                {
+                    "action": "float",
+                    "direction": "pinch",
+                    "fingers": 4,
+                    "kind": "hyprland"
+                },
+                {
+                    "action": "workspace",
+                    "direction": "horizontal",
+                    "fingers": 3,
+                    "kind": "hyprland"
+                },
+                {
+                    "action": "scratchpadUp",
+                    "direction": "up",
+                    "fingers": 3,
+                    "kind": "lua"
+                },
+                {
+                    "action": "scratchpadDown",
+                    "direction": "down",
+                    "fingers": 3,
+                    "kind": "lua"
+                }
+            ],
+            "enable": true,
+            "trackedDistance": 280
         }
     },
     "language": {
+        "aiModel": "gemini-3.8-flash",
         "translator": {
             "defaultSourceLanguage": "English",
             "defaultTargetLanguage": "Portugu\u00eas Brasileiro",
             "engine": "auto",
-            "sourceLanguage": "\u010ce\u0161tina",
-            "targetLanguage": "Portugu\u00eas Brasileiro"
+            "sourceLanguage": "Portugu\u00eas Brasileiro",
+            "targetLanguage": "English"
         },
-        "ui": "auto"
+        "ui": "en_US"
     },
     "launcher": {
         "pinnedApps": [
@@ -2147,11 +3380,17 @@
             "to": "06:30"
         }
     },
+    "liveDraw": {
+        "boardDark": "#1f2124",
+        "boardLight": "#f7f6f2",
+        "boardPattern": "grid",
+        "enable": true,
+        "mouseSmoothing": 55,
+        "nativeCursor": false,
+        "sheetMode": "screen"
+    },
     "localsend": {
-        "autoStart": true,
-        "downloadPath": "$HOME/Downloads",
-        "preferPopupOverNotification": true,
-        "showNotifications": true
+        "downloadPath": "$HOME/Downloads/localsend"
     },
     "lock": {
         "blur": {
@@ -2240,8 +3479,11 @@
     },
     "lyricsService": {
         "enable": true,
+        "enableBetterlyrics": true,
         "enableGenius": true,
         "enableLrclib": true,
+        "enableLrcmux": true,
+        "enableNetease": true,
         "enableYtmusic": true,
         "lyricsProvider": "auto"
     },
@@ -2249,6 +3491,7 @@
         "albumArtBlurAnimations": true,
         "dynamicAlbumColors": true,
         "filterDuplicatePlayers": true,
+        "preferMusicPlayers": true,
         "priorityPlayer": ""
     },
     "mediaDownloader": {
@@ -2272,327 +3515,6 @@
         "videoCodec": "any",
         "videoResolution": "best",
         "writeThumbnail": false
-    },
-    "modes": {
-        "enable": true,
-        "flash": "auto",
-        "game": {
-            "extraClasses": [],
-            "gpuThreshold": 45,
-            "holdSec": 20,
-            "useDesktopCategory": true,
-            "useGpuHeuristic": true,
-            "useLauncherClasses": true
-        },
-        "graceSec": 5,
-        "lastModeId": "work",
-        "lastRoutineId": "",
-        "lastTab": "modes",
-        "lockPill": true,
-        "modes": [
-            {
-                "actions": [
-                    {
-                        "type": "dnd",
-                        "value": true
-                    },
-                    {
-                        "type": "nightLight",
-                        "value": true
-                    },
-                    {
-                        "type": "screenShader",
-                        "value": "grayscale"
-                    },
-                    {
-                        "type": "brightness",
-                        "value": 20
-                    },
-                    {
-                        "type": "keepAwake",
-                        "value": false
-                    }
-                ],
-                "auto": false,
-                "color": "",
-                "end": {
-                    "autoOffMin": 0,
-                    "notify": true,
-                    "revert": true,
-                    "strict": false
-                },
-                "icon": "bedtime",
-                "id": "sleep",
-                "match": "any",
-                "name": "Sleep",
-                "notify": true,
-                "preset": true,
-                "triggers": [
-                    {
-                        "days": [
-                            1,
-                            2,
-                            3,
-                            4,
-                            5,
-                            6,
-                            7
-                        ],
-                        "forSec": 0,
-                        "from": "23:00",
-                        "not": false,
-                        "to": "07:00",
-                        "type": "schedule"
-                    }
-                ]
-            },
-            {
-                "actions": [
-                    {
-                        "type": "dnd",
-                        "value": true
-                    },
-                    {
-                        "type": "keepAwake",
-                        "value": true
-                    },
-                    {
-                        "type": "powerProfile",
-                        "value": "balanced"
-                    }
-                ],
-                "auto": false,
-                "color": "",
-                "end": {
-                    "autoOffMin": 0,
-                    "notify": true,
-                    "revert": true,
-                    "strict": false
-                },
-                "icon": "work",
-                "id": "work",
-                "match": "any",
-                "name": "Work",
-                "notify": true,
-                "preset": true,
-                "triggers": [
-                    {
-                        "days": [
-                            1,
-                            2,
-                            3,
-                            4,
-                            5
-                        ],
-                        "forSec": 0,
-                        "from": "09:00",
-                        "not": false,
-                        "to": "18:00",
-                        "type": "schedule"
-                    }
-                ]
-            },
-            {
-                "actions": [
-                    {
-                        "type": "dnd",
-                        "value": true
-                    },
-                    {
-                        "type": "media",
-                        "value": "pause"
-                    }
-                ],
-                "auto": false,
-                "color": "",
-                "end": {
-                    "autoOffMin": 0,
-                    "notify": true,
-                    "revert": true,
-                    "strict": false
-                },
-                "icon": "center_focus_strong",
-                "id": "focus",
-                "match": "any",
-                "name": "Focus",
-                "notify": true,
-                "preset": true,
-                "triggers": []
-            },
-            {
-                "actions": [
-                    {
-                        "type": "gameMode",
-                        "value": true
-                    },
-                    {
-                        "type": "dnd",
-                        "value": true
-                    },
-                    {
-                        "type": "powerProfile",
-                        "value": "performance"
-                    },
-                    {
-                        "type": "keepAwake",
-                        "value": true
-                    },
-                    {
-                        "type": "nightLight",
-                        "value": false
-                    }
-                ],
-                "auto": false,
-                "color": "",
-                "end": {
-                    "autoOffMin": 0,
-                    "notify": true,
-                    "revert": true,
-                    "strict": false
-                },
-                "icon": "sports_esports",
-                "id": "gaming",
-                "match": "any",
-                "name": "Gaming",
-                "notify": true,
-                "preset": true,
-                "triggers": [
-                    {
-                        "forSec": 0,
-                        "not": false,
-                        "type": "game",
-                        "when": "running"
-                    }
-                ]
-            },
-            {
-                "actions": [
-                    {
-                        "type": "dnd",
-                        "value": true
-                    },
-                    {
-                        "type": "keepAwake",
-                        "value": true
-                    },
-                    {
-                        "type": "nightLight",
-                        "value": false
-                    }
-                ],
-                "auto": false,
-                "color": "",
-                "end": {
-                    "autoOffMin": 0,
-                    "notify": true,
-                    "revert": true,
-                    "strict": false
-                },
-                "icon": "theaters",
-                "id": "theater",
-                "match": "any",
-                "name": "Theater",
-                "notify": true,
-                "preset": true,
-                "triggers": [
-                    {
-                        "forSec": 0,
-                        "not": false,
-                        "type": "fullscreen"
-                    }
-                ]
-            },
-            {
-                "actions": [
-                    {
-                        "type": "dnd",
-                        "value": true
-                    },
-                    {
-                        "type": "keepAwake",
-                        "value": true
-                    },
-                    {
-                        "type": "nightLight",
-                        "value": false
-                    },
-                    {
-                        "type": "screenShader",
-                        "value": ""
-                    }
-                ],
-                "auto": false,
-                "color": "",
-                "end": {
-                    "autoOffMin": 0,
-                    "notify": true,
-                    "revert": true,
-                    "strict": false
-                },
-                "icon": "co_present",
-                "id": "presentation",
-                "match": "any",
-                "name": "Presentation",
-                "notify": true,
-                "preset": true,
-                "triggers": [
-                    {
-                        "count": 2,
-                        "forSec": 0,
-                        "names": [],
-                        "not": false,
-                        "type": "monitors"
-                    }
-                ]
-            },
-            {
-                "actions": [
-                    {
-                        "type": "nightLight",
-                        "value": true
-                    },
-                    {
-                        "type": "brightness",
-                        "value": 50
-                    }
-                ],
-                "auto": false,
-                "color": "",
-                "end": {
-                    "autoOffMin": 0,
-                    "notify": true,
-                    "revert": true,
-                    "strict": false
-                },
-                "icon": "spa",
-                "id": "relax",
-                "match": "any",
-                "name": "Relax",
-                "notify": true,
-                "preset": true,
-                "triggers": [
-                    {
-                        "days": [
-                            1,
-                            2,
-                            3,
-                            4,
-                            5,
-                            6,
-                            7
-                        ],
-                        "forSec": 0,
-                        "from": "20:00",
-                        "not": false,
-                        "to": "23:00",
-                        "type": "schedule"
-                    }
-                ]
-            }
-        ],
-        "overlayEnabled": true,
-        "presetsSeeded": true,
-        "routines": []
     },
     "musicRecognition": {
         "interval": 4,
@@ -2619,6 +3541,7 @@
     },
     "oledSaver": {
         "antiBurnIn": true,
+        "clockStyle": "dial",
         "cursorHideDelay": 5,
         "enable": true,
         "lockTimeout": 10
@@ -2656,6 +3579,7 @@
     "osk": {
         "autoShow": {
             "allowMouse": false,
+            "allowMouseInDesktop": false,
             "allowPen": true,
             "allowTouch": true,
             "enable": false,
@@ -2677,18 +3601,24 @@
             "media",
             "volumeMixer",
             "resources",
-            "discordVoice"
+            "discordVoice",
+            "perfMonitor"
         ],
         "clickthroughOpacity": 0.8,
         "darkenScreen": true,
         "discordVoice": {
+            "autoPin": false,
             "autoResize": true,
             "avatarSize": 52,
             "blurEnabled": true,
+            "joinLeaveNotices": true,
             "layoutMode": "column",
             "maxAvatars": 8,
+            "messageNotices": true,
+            "messagePreview": true,
             "participantBackground": "name",
             "participantBackgroundOpacity": 0.72,
+            "pttIndicator": true,
             "speakingPulseContinuous": true
         },
         "floatingImage": {
@@ -2701,15 +3631,81 @@
             "showSlider": true,
             "useGradientMask": true
         },
-        "notes": {
-            "allowEditingIcon": true,
-            "showTabs": true
-        },
-        "openingZoomAnimation": true
+        "openingZoomAnimation": true,
+        "perfMonitor": {
+            "anchor": "topRight",
+            "autoPin": false,
+            "backgroundOpacity": 0.55,
+            "blur": false,
+            "colorCodeFps": true,
+            "cpuName": "",
+            "footerText": "",
+            "fpsOnly": false,
+            "fpsTarget": 60,
+            "gamesAutoWired": true,
+            "gpuDevice": "auto",
+            "gpuName": "",
+            "hotTemp": 85,
+            "mangohudHideHud": true,
+            "mangohudLogInterval": 100,
+            "monoNumbers": true,
+            "palette": "accent",
+            "pingTarget": "",
+            "scale": 1,
+            "showBattery": true,
+            "showBatteryEnergy": true,
+            "showBatteryPower": false,
+            "showBatteryTime": false,
+            "showClock": false,
+            "showCpu": true,
+            "showCpuClock": true,
+            "showCpuPower": true,
+            "showCpuTemp": true,
+            "showCpuUsage": true,
+            "showDetails": true,
+            "showDriver": true,
+            "showFps": true,
+            "showFpsAverage": true,
+            "showFpsCap": true,
+            "showFpsLow01": false,
+            "showFpsLow1": true,
+            "showFrametime": true,
+            "showFrametimeGraph": true,
+            "showGameMode": true,
+            "showGpu": true,
+            "showGpuClock": true,
+            "showGpuFan": false,
+            "showGpuMemClock": false,
+            "showGpuPower": true,
+            "showGpuTemp": true,
+            "showGpuUsage": true,
+            "showIcons": false,
+            "showNetDown": true,
+            "showNetJitter": false,
+            "showNetLoss": false,
+            "showNetUp": true,
+            "showNetwork": false,
+            "showPowerProfile": true,
+            "showProcess": true,
+            "showRam": true,
+            "showResolution": true,
+            "showSessionTime": true,
+            "showStutter": true,
+            "showSwap": false,
+            "showVram": true,
+            "snapMargin": 16,
+            "statsWindow": 30,
+            "style": "bars",
+            "title": "",
+            "updateInterval": 1000,
+            "uppercase": true,
+            "width": 280
+        }
     },
     "overview": {
         "animationStyle": "bounce",
         "autoScaleFactor": 1,
+        "cardDesign": "recents",
         "centerIcons": true,
         "columns": 5,
         "enable": true,
@@ -2732,12 +3728,9 @@
     "panelFamily": "ii",
     "phone": {
         "contacts": {
-            "enabled": true,
-            "hideUnnamed": true,
             "showAvatars": true,
             "sortBy": "first"
         },
-        "kdeconnectEnabled": true,
         "microphone": {
             "autoGainControl": false,
             "connection": "wifi",
@@ -2748,8 +3741,6 @@
             "port": 4748,
             "setAsDefault": false
         },
-        "mirrorNotificationsToDesktop": true,
-        "remoteCommands": true,
         "scrcpy": {
             "alwaysOnTop": false,
             "appMode": {
@@ -2766,12 +3757,9 @@
                 "showAppIcons": true,
                 "systemDecorations": true
             },
-            "autoResume": true,
-            "autoWirelessIp": true,
-            "bitRate": "8M",
+            "bitRate": "20M",
             "clipboardSync": true,
             "embed": {
-                "enabled": true,
                 "keepWarmSeconds": 120
             },
             "fullscreen": false,
@@ -2780,20 +3768,25 @@
             "maxSize": 0,
             "noAudio": false,
             "noPowerOn": false,
-            "pinAdbPort": false,
             "recording": {
-                "folder": "",
+                "bitRate": "24M",
+                "maxFps": 60,
                 "withAudio": true
             },
             "showTerminal": false,
             "showTouches": false,
             "stayAwake": false,
             "turnScreenOff": false,
-            "useWireless": false,
             "videoBuffer": 0,
+            "wireless": {
+                "bitRate": "14M",
+                "codec": "auto",
+                "limit": true,
+                "maxFps": 60,
+                "maxSize": 0
+            },
             "wirelessPort": "5555"
         },
-        "showPeripheralCards": true,
         "webcam": {
             "bitrate": "4M",
             "cameraFacing": "front",
@@ -2808,6 +3801,7 @@
     },
     "policies": {
         "ai": 1,
+        "anki": 1,
         "phone": 1,
         "player": 0,
         "translator": 1,
@@ -2842,6 +3836,22 @@
             "showLabel": false,
             "windows": true
         }
+    },
+    "reopenClosedWindow": {
+        "depth": 10,
+        "enable": true,
+        "ignoredClasses": [
+            "org.quickshell",
+            "quickshell",
+            "xdg-desktop-portal-gtk",
+            "org.freedesktop.impl.portal.desktop.kde",
+            "org.kde.polkit-kde-authentication-agent-1",
+            "hyprpolkitagent",
+            "hyprland-share-picker",
+            "pinentry-qt",
+            "gcr-prompter"
+        ],
+        "minLifetimeMs": 1500
     },
     "resources": {
         "diskInterval": 30000,
@@ -2889,41 +3899,7 @@
         "lastUsed": ""
     },
     "screenSnip": {
-        "savePath": "$HOME/Pictures/Wallpapers"
-    },
-    "screenTime": {
-        "alwaysAllowed": [],
-        "autoCloseSeconds": 0,
-        "enable": true,
-        "limits": [
-            {
-                "days": [
-                    true,
-                    true,
-                    true,
-                    true,
-                    true,
-                    true,
-                    true
-                ],
-                "enabled": true,
-                "id": "mukhk8fsdwp0",
-                "keys": [
-                    "org.vinegarhq.Sober"
-                ],
-                "kind": "app",
-                "minutes": 60,
-                "name": "",
-                "strict": false
-            }
-        ],
-        "notifyOnLimit": true,
-        "overdueReminderMinutes": 15,
-        "pinForEdits": false,
-        "pinHash": "",
-        "schedules": [],
-        "warnLastMinute": true,
-        "warnMinutes": 5
+        "savePath": "$HOME/Pictures/Screenshots"
     },
     "search": {
         "appearance": {
@@ -2931,6 +3907,7 @@
             "accentStrength": 0.3,
             "panelBodyHeight": 520,
             "panelWidth": 940,
+            "resultsStyle": "expressive",
             "showKeyHintBar": true,
             "showKeyHints": true
         },
@@ -2999,11 +3976,12 @@
         "dashboardEntranceAnimations": false,
         "dashboardHeader": {
             "avatarShape": "Cookie9Sided",
-            "buttonsDesign": "circles",
+            "buttonsDesign": "default",
             "customText": "",
             "profileImageType": "user_profile",
             "textMode": "uptime"
         },
+        "dashboardStyle": "controlCenter",
         "dashboardSubHeader": {
             "customText": "",
             "greetingSubtextMode": "uptime"
@@ -3063,19 +4041,55 @@
                             "type": "audio"
                         },
                         {
-                            "id": "mediaWidget",
-                            "sizeH": 2,
-                            "sizeW": 4,
-                            "type": "mediaWidget"
-                        }
-                    ],
-                    [
+                            "id": "phoneMirror",
+                            "sizeH": 1,
+                            "sizeW": 1,
+                            "type": "phoneMirror"
+                        },
+                        {
+                            "id": "smartDevices",
+                            "sizeH": 1,
+                            "sizeW": 1,
+                            "type": "smartDevices"
+                        },
+                        {
+                            "id": "nightLight",
+                            "sizeH": 1,
+                            "sizeW": 1,
+                            "type": "nightLight"
+                        },
+                        {
+                            "id": "darkMode",
+                            "sizeH": 1,
+                            "sizeW": 1,
+                            "type": "darkMode"
+                        },
                         {
                             "id": "idleInhibitor",
-                            "sizeH": 2,
+                            "sizeH": 1,
                             "sizeW": 1,
                             "type": "idleInhibitor"
                         },
+                        {
+                            "id": "powerProfile",
+                            "sizeH": 1,
+                            "sizeW": 1,
+                            "type": "powerProfile"
+                        },
+                        {
+                            "id": "screenRecord",
+                            "sizeH": 1,
+                            "sizeW": 1,
+                            "type": "screenRecord"
+                        },
+                        {
+                            "id": "laptopKeyboard",
+                            "sizeH": 1,
+                            "sizeW": 1,
+                            "type": "laptopKeyboard"
+                        }
+                    ],
+                    [
                         {
                             "id": "modes",
                             "sizeH": 2,
@@ -3107,18 +4121,6 @@
                             "type": "easyEffects"
                         },
                         {
-                            "id": "nightLight",
-                            "sizeH": 1,
-                            "sizeW": 2,
-                            "type": "nightLight"
-                        },
-                        {
-                            "id": "darkMode",
-                            "sizeH": 1,
-                            "sizeW": 2,
-                            "type": "darkMode"
-                        },
-                        {
                             "id": "kdeConnect",
                             "sizeH": 1,
                             "sizeW": 2,
@@ -3129,6 +4131,12 @@
                             "sizeH": 1,
                             "sizeW": 2,
                             "type": "gameMode"
+                        },
+                        {
+                            "id": "liveDraw",
+                            "sizeH": 2,
+                            "sizeW": 1,
+                            "type": "liveDraw"
                         }
                     ]
                 ]
@@ -3218,6 +4226,7 @@
                     "keyboardBacklight"
                 ]
             },
+            "expressive": false,
             "style": "android",
             "useThreeWaySliders": true
         },
@@ -3454,56 +4463,9 @@
         "restoreOnUntile": true,
         "showOnDragStart": true
     },
-    "time": {
-        "alarms": {
-            "autoSilenceMinutes": 5,
-            "catchUpMinutes": 10,
-            "showAlarmsSection": true,
-            "showAnalogClock": true,
-            "showUpcoming": true,
-            "showWorldClocks": true,
-            "snoozeMinutes": 9,
-            "upcomingMinutes": 60,
-            "useFullscreenPopup": true,
-            "wakeFromSuspend": true,
-            "wakeLeadSeconds": 90
-        },
-        "dateFormat": "dd/MM, ddd",
-        "dateWithYearFormat": "dd/MM/yyyy",
-        "firstDayOfWeek": 6,
-        "format": "hh:mm",
-        "longDateFormat": "dd/MM/yyyy",
-        "pomodoro": {
-            "breakTime": 300,
-            "cyclesBeforeLongBreak": 4,
-            "focus": 1500,
-            "longBreak": 900,
-            "notify": true
-        },
-        "secondPrecision": false,
-        "secondsFormat": "ss",
-        "shortDateFormat": "dd/MM",
-        "timer": {
-            "notify": true,
-            "presets": [
-                60,
-                300,
-                600,
-                900,
-                1800,
-                3600
-            ]
-        },
-        "worldClocks": [
-            {
-                "name": "",
-                "tz": "Europe/London"
-            }
-        ]
-    },
     "tray": {
         "filterPassive": false,
-        "invertPinnedItems": true,
+        "invertPinnedItems": false,
         "monochromeIcons": true,
         "pinnedItems": [
             "Fcitx"
@@ -3589,6 +4551,16 @@
         "service": "wallhaven",
         "showAnimeResults": false,
         "sort": "favourites"
+    },
+    "windowSwitcher": {
+        "currentMonitorOnly": false,
+        "enable": true,
+        "includeOtherWorkspaces": true,
+        "peekDelayMs": 600,
+        "peekWholeWorkspace": false,
+        "searchAnywhere": false,
+        "showKeyHints": true,
+        "showThumbnails": true
     },
     "windows": {
         "centerTitle": true,

@@ -8,7 +8,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **ESTELAR** (`estelar`, v1.0.0)
 - **F40** (`f40`, v1.0.0)
 - **Crabcake** (`crabcake`, v1.0.0) — hello sir
-- **GoogleBook** (`googlebook`, v1.0.0) — GoogleBook
+- **GoogleBook** (`googlebook`, v1.0.1) — GoogleBook
 - **Power** (`power`, v1.0.0) — powa
 - **Cerrote Sete** (`cerrote-sete`, v1.0.0) — cerrote sete aura farming
 - **Power2** (`power2`, v1.0.0) — very pinky, this doesn't suits me
