@@ -1,0 +1,21 @@
+{
+    "schema": 1,
+    "name": "Carmesin",
+    "author": "P3DROVFX",
+    "description": "Carmesin",
+    "version": "1.0.0",
+    "configVersion": 35,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-16b882a1.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-11-29",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.jpg",
+    "banner": "banner.jpg"
+}

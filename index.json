@@ -140,6 +140,20 @@
                 "presets/blonde/screenshots/1-fd3d4d16.png"
             ],
             "updatedAt": "2026-11-12T19:44:02Z"
+        },
+        {
+            "id": "carmesin",
+            "name": "Carmesin",
+            "description": "Carmesin",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/carmesin",
+            "updatedAt": "2026-11-29T23:23:12Z",
+            "wallpaper": "presets/carmesin/wallpaper.jpg",
+            "banner": "presets/carmesin/banner.jpg",
+            "screenshots": [
+                "presets/carmesin/screenshots/1-16b882a1.png"
+            ]
         }
     ]
 }
