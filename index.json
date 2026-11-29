@@ -154,6 +154,17 @@
             "screenshots": [
                 "presets/carmesin/screenshots/1-16b882a1.png"
             ]
+        },
+        {
+            "id": "clean",
+            "name": "clean",
+            "description": "Initial",
+            "version": "1.0.0",
+            "configVersion": 34,
+            "path": "presets/clean",
+            "updatedAt": "2026-11-29T23:44:56Z",
+            "wallpaper": "presets/clean/wallpaper.png",
+            "banner": "presets/clean/banner.png"
         }
     ]
 }

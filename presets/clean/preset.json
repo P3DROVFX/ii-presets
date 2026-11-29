@@ -1,0 +1,19 @@
+{
+    "schema": 1,
+    "name": "clean",
+    "author": "P3DROVFX",
+    "description": "Initial",
+    "version": "1.0.0",
+    "configVersion": 34,
+    "config": "config.json",
+    "screenshots": [],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-11-29",
+            "notes": "Use this preset if you want to set up the shell from 0 toggles turned on, this preset don't have anything enabled and will consume the least amount of ram, you can make light presets from this point. Note that some toggles aren't turned off becasue a black list on the presets system, like cheatsheet and apps"
+        }
+    ],
+    "wallpaper": "wallpaper.png",
+    "banner": "banner.png"
+}

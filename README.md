@@ -15,6 +15,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **Joust** (`joust`, v1.0.0)
 - **Blonde** (`blonde`, v1.0.0) — Original wallpaper: https://www.pixiv.net/en/artworks/143873862
 - **Carmesin** (`carmesin`, v1.0.0) — Carmesin
+- **clean** (`clean`, v1.0.0) — Initial
 
 ## How to Install
 
