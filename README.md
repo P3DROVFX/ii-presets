@@ -16,6 +16,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **Blonde** (`blonde`, v1.0.0) — Original wallpaper: https://www.pixiv.net/en/artworks/143873862
 - **Carmesin** (`carmesin`, v1.0.0) — Carmesin
 - **clean** (`clean`, v1.0.0) — Initial
+- **DOS** (`dos`, v1.0.0)
 
 ## How to Install
 
