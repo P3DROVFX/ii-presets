@@ -176,6 +176,20 @@
             "updatedAt": "2026-12-05T18:39:35Z",
             "wallpaper": "presets/dos/wallpaper.png",
             "banner": "presets/dos/banner.png"
+        },
+        {
+            "id": "bang",
+            "name": "Bang",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 30,
+            "path": "presets/bang",
+            "updatedAt": "2026-12-05T18:43:06Z",
+            "wallpaper": "presets/bang/wallpaper.png",
+            "banner": "presets/bang/banner.png",
+            "screenshots": [
+                "presets/bang/screenshots/1-5b779518.png"
+            ]
         }
     ]
 }

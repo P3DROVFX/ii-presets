@@ -17,6 +17,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **Carmesin** (`carmesin`, v1.0.0) — Carmesin
 - **clean** (`clean`, v1.0.0) — Initial
 - **DOS** (`dos`, v1.0.0)
+- **Bang** (`bang`, v1.0.0)
 
 ## How to Install
 
