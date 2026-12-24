@@ -3,13 +3,18 @@
     "name": "GoogleBook",
     "author": "P3DROVFX",
     "description": "GoogleBook",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "configVersion": 34,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-62b4e12c.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.2",
+            "date": "2026-12-24",
+            "notes": "Maintenance release: no changes to settings or pictures."
+        },
         {
             "version": "1.0.1",
             "date": "2026-11-23",
