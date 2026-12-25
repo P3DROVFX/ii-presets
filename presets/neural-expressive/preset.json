@@ -1,0 +1,21 @@
+{
+    "schema": 1,
+    "name": "Neural Expressive",
+    "author": "P3DROVFX",
+    "description": "Liquid Glass enabled",
+    "version": "1.0.0",
+    "configVersion": 36,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-396f8b13.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-24",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.png",
+    "banner": "banner.png"
+}

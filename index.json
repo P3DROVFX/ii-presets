@@ -190,6 +190,20 @@
             "screenshots": [
                 "presets/bang/screenshots/1-5b779518.png"
             ]
+        },
+        {
+            "id": "neural-expressive",
+            "name": "Neural Expressive",
+            "description": "Liquid Glass enabled",
+            "version": "1.0.0",
+            "configVersion": 36,
+            "path": "presets/neural-expressive",
+            "updatedAt": "2026-12-25T02:33:53Z",
+            "wallpaper": "presets/neural-expressive/wallpaper.png",
+            "banner": "presets/neural-expressive/banner.png",
+            "screenshots": [
+                "presets/neural-expressive/screenshots/1-396f8b13.png"
+            ]
         }
     ]
 }

@@ -18,6 +18,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **clean** (`clean`, v1.0.0) — Initial
 - **DOS** (`dos`, v1.0.0)
 - **Bang** (`bang`, v1.0.0)
+- **Neural Expressive** (`neural-expressive`, v1.0.0) — Liquid Glass enabled
 
 ## How to Install
 
