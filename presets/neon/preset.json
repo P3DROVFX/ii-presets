@@ -1,0 +1,22 @@
+{
+    "schema": 1,
+    "name": "Neon",
+    "author": "P3DROVFX",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 36,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-b0e62db3.png",
+        "screenshots/2-9fcb1398.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-25",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.png",
+    "banner": "banner.png"
+}

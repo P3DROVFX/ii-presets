@@ -204,6 +204,21 @@
             "screenshots": [
                 "presets/neural-expressive/screenshots/1-396f8b13.png"
             ]
+        },
+        {
+            "id": "neon",
+            "name": "Neon",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 36,
+            "path": "presets/neon",
+            "updatedAt": "2026-12-26T02:40:21Z",
+            "wallpaper": "presets/neon/wallpaper.png",
+            "banner": "presets/neon/banner.png",
+            "screenshots": [
+                "presets/neon/screenshots/1-b0e62db3.png",
+                "presets/neon/screenshots/2-9fcb1398.png"
+            ]
         }
     ]
 }
